@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+calmclass-frontend/node_modules/
+calmclass-frontend/.next/
+calmclass-frontend/out/
+calmclass-frontend/.cache/
+
+# Python
+calmclass-backend/__pycache__/
+calmclass-backend/*.py[cod]
+calmclass-backend/*$py.class
+calmclass-backend/venv/
+calmclass-backend/env/
+calmclass-backend/.pytest_cache/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+calmclass-frontend/.env.local
+calmclass-backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.coverage
+
+# Build outputs
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3

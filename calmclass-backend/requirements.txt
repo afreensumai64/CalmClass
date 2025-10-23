@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+pymongo
+passlib[bcrypt]
+python-jose[cryptography]
+# AI dependencies (stubs)
+numpy
+opencv-python-headless
+mediapipe
+# CORS
+fastapi-cors
